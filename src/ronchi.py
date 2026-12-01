@@ -17,7 +17,7 @@ out_dir = "data/ronchi_rulings_out/"
 # Load the csv grey value data
 df = pd.read_csv(data_dir + file_name)
 
-# Remove the first column; it is inaccurate and unneeded
+# Keep only the gray values
 gray_values = df["Gray_Value"].to_numpy()
 
 # Find peaks
