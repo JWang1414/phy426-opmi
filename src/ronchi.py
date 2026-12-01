@@ -32,5 +32,5 @@ np.savetxt(out_dir + file_name, gray_values[all_indices], fmt="%.3f", delimiter=
 # Plotting for debugging
 plt.plot(gray_values)
 plt.plot(all_indices, gray_values[all_indices])
-plt.hlines(mean, 10, len(gray_values) - 10, linestyles="dashed")
+plt.hlines(mean, 0, len(gray_values), linestyles="dashed")
 plt.show()
