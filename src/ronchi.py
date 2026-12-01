@@ -1,7 +1,9 @@
 """
-The goal of this script is to isolate regions of maximum and minimum contrast on the Ronchi rulings datasets.
+The goal of this script is to isolate regions of maximum and minimum contrast
+on the Ronchi rulings datasets.
 
-Once that dataset has been minimized to something reasonable, a simple analysis can be done with in a spreadsheet
+Once that dataset has been minimized to something reasonable, a simple
+analysis can be done with in a spreadsheet
 """
 
 import matplotlib.pyplot as plt
